@@ -110,9 +110,9 @@
         </nav>
         <div id="bolum-ozet"><p><strong>Kurumsal Özet:</strong> Modern araçlarda gövde kontrol modülü (BCM), motor kontrol ünitesi (ECU) ve direksiyon kolonu kilidi (ESL) yüksek hızlı CAN-Bus veri hatları üzerinden kriptografik el sıkışma protokolleriyle haberleşir. İletişim hattındaki voltaj dalgalanmaları veya senkronizasyon sapmaları doğrudan araç çalıştırma izinlerini etkiler.</p></div>
         <h2 id="bolum-analiz">Teknik Saha Değerlendirmesi</h2>
-        <p>Soğuk ortamda iç direnci yükselen kumanda pilleri anlık akım çekiminde voltaj düşümü yaşayarak aracın kapıları açmamasına neden olabilir. Çoğu modern araçta pil zayıfladığında kumandayı direksiyon kolonundaki endüktif bobine yaklaştırarak motoru çalıştırmak mümkündür.</p>
-        <p>Mekanik kilit yuvalarına yüksek basınçlı su veya yoğun ev tipi yağlar sıkmak toz toplayarak şifre pimlerinin yapışmasına yol açar; bunun yerine PTFE veya grafit bazlı kuru yağlayıcılar tercih edilmelidir.</p>
-        <p>Mevsimsel araç anahtarı bakımı, pil seçimi ve kilit koruma yöntemleriyle ilgili detaylı saha notları aşağıda listelenmiştir.</p>
+        <p>Kontak açıldığı anda anten halkası üzerinden beslenen pasif transponder çip, BCM tarafından gönderilen değişken sorgu paketini 128-bit şifreleme anahtarıyla yanıtlar. Bu doğrulama milisaniyeler içinde tamamlanmadığında gösterge panelinde güvenlik ikazı yanar ve yakıt enjeksiyonu yazılımsal olarak kilitlenir.</p>
+        <p>Saha servis kayıtları incelendiğinde, anahtar kodlama ve veri yolu teşhis süreçlerinin büyük bölümünün zayıf akü beslemesi ve hatalı şasi bağlantılarından kaynaklandığı görülmektedir. Stabil referans gerilimi olmadan yapılan EEPROM veya OBD tabanlı müdahaleler kontrol ünitelerinde kalıcı senkronizasyon bozulmasına yol açabilir.</p>
+        <p>Ayrıntılı saha deneyimleri, ikinci el araç alımında güvenlik kontrolleri ve farklı marka protokollerinin karşılaştırmalı özetleri için aşağıda listelenen bağımsız teknik kaynaklar ve derleme bültenleri referans olarak incelenebilir.</p>
         <p><strong>Derin Saha Protokol Analizi (Motosiklet İmmobilizer (HISS/YISS) &amp; Filo Çözümleri):</strong> Yüksek hacimli motosikletlerde (Honda HISS, Yamaha YISS, Vespa/Piaggio CDI ve Keyless Scooter) tüm anahtarlar veya kırmızı master anahtar kaybolduğunda sürücülere sıkça komple beyin ve kontak seti değişimi önerilmektedir. Oysa EEPROM tabanlı doğrudan veri işleme altyapısına sahip uzman teknik merkezler, orijinal ECU/SCU ünitesini bozmadan dakikalar içinde yeni çalışan anahtar ve kumanda üretebilir.</p>
         <h2 id="bolum-tablo">Motosiklet İmmobilizer ve Hafif Ticari Araç Anahtar Sistemleri Özeti</h2>
         <div class="table-wrap">
@@ -133,10 +133,10 @@
         <ul class="refs">
         <li><strong>Sektörel Seçki Derlemesi #1:</strong> <a href="https://telegra.ph/Ticari-Ara%C3%A7-Filolar%C4%B1-ve-Motosikletler-%C4%B0%C3%A7in-Anahtar-G%C3%BCvenli%C4%9Fi-Derlemesi-11-12">Otomotiv CAN-Bus Ağ Topolojisi ve Elektronik Anahtar Yetkilendirme Mimarisi — Hizmet Dizini 1</a></li>
         <li><strong>Sektörel Seçki Derlemesi #2:</strong> <a href="https://telegra.ph/Ticari-Ara%C3%A7-Filolar%C4%B1-ve-Motosikletler-%C4%B0%C3%A7in-Anahtar-G%C3%BCvenli%C4%9Fi-Derlemesi-11-12-2">Otomotiv CAN-Bus Ağ Topolojisi ve Elektronik Anahtar Yetkilendirme Mimarisi — Hizmet Dizini 2</a></li>
-        <li><a href="https://otomobil-g-venli-i10875.goabroadblog.com/42400551/modern-ara%C3%A7larda-anahtar-kayb%C4%B1-ve-elektronik-kodlama-s%C3%BCre%C3%A7leri">kurumsal çözüm ve teknik detaylar</a> <span style="color:#94a3b8;font-size:12px;">(otomobil-g-venli-i10875.goabroadblog.com)</span></li>
-        <li><a href="https://immobilizersistemi09764.blogofchange.com/43596175/ara%C3%A7larda-%C4%B0mmobilizer-ar%C4%B1zas%C4%B1-neden-olur-uzman-%C3%87%C3%B6z%C3%BCm-%C3%96nerileri">ikinci el güvenlik ve servis rehberi</a> <span style="color:#94a3b8;font-size:12px;">(immobilizersistemi09764.blogofchange.com)</span></li>
-        <li><a href="https://immobilizer-sistemi98653.vblogetin.com/49356203/otomobil-kumandas%C4%B1-ve-kontak-ar%C4%B1zalar%C4%B1nda-teknik-%C3%87%C3%B6z%C3%BCm-rehberi">resmi hizmet tanıtım özeti</a> <span style="color:#94a3b8;font-size:12px;">(immobilizer-sistemi98653.vblogetin.com)</span></li>
-        <li><a href="https://immobilizersistemi32097.slypage.com/43472157/otomobil-kumandas%C4%B1-ve-kontak-ar%C4%B1zalar%C4%B1nda-teknik-%C3%87%C3%B6z%C3%BCm-rehberi">garantili yedek anahtar incelemesi</a> <span style="color:#94a3b8;font-size:12px;">(immobilizersistemi32097.slypage.com)</span></li>
+        <li><a href="https://otomobil-g-venli-i10875.goabroadblog.com/42400551/modern-ara%C3%A7larda-anahtar-kayb%C4%B1-ve-elektronik-kodlama-s%C3%BCre%C3%A7leri">doğrulanmış oto anahtar rehberi</a> <span style="color:#94a3b8;font-size:12px;">(otomobil-g-venli-i10875.goabroadblog.com)</span></li>
+        <li><a href="https://immobilizersistemi09764.blogofchange.com/43596175/ara%C3%A7larda-%C4%B0mmobilizer-ar%C4%B1zas%C4%B1-neden-olur-uzman-%C3%87%C3%B6z%C3%BCm-%C3%96nerileri">mobil oto servis bilgilendirmesi</a> <span style="color:#94a3b8;font-size:12px;">(immobilizersistemi09764.blogofchange.com)</span></li>
+        <li><a href="https://immobilizer-sistemi98653.vblogetin.com/49356203/otomobil-kumandas%C4%B1-ve-kontak-ar%C4%B1zalar%C4%B1nda-teknik-%C3%87%C3%B6z%C3%BCm-rehberi">ikinci el güvenlik ve servis rehberi</a> <span style="color:#94a3b8;font-size:12px;">(immobilizer-sistemi98653.vblogetin.com)</span></li>
+        <li><a href="https://immobilizersistemi32097.slypage.com/43472157/otomobil-kumandas%C4%B1-ve-kontak-ar%C4%B1zalar%C4%B1nda-teknik-%C3%87%C3%B6z%C3%BCm-rehberi">kurumsal çözüm ve teknik detaylar</a> <span style="color:#94a3b8;font-size:12px;">(immobilizersistemi32097.slypage.com)</span></li>
         <li><a href="https://otomobil-g-venli-i19864.jiliblog.com/100200542/otomobillerde-%C4%B0mmobilizer-ve-ak%C4%B1ll%C4%B1-anahtar-teknolojisi-nas%C4%B1l-%C3%87al%C4%B1%C5%9F%C4%B1r">lisanslı kodlama merkezi değerlendirmesi</a> <span style="color:#94a3b8;font-size:12px;">(otomobil-g-venli-i19864.jiliblog.com)</span></li>
         </ul>
         <p>Sektörel standartlar ve kurumsal literatür için ayrıca <a href="https://tr.wikipedia.org/wiki/%C4%B0mmobilizer" rel="nofollow noopener">Wikipedia İmmobilizer Maddesi</a> referansı incelenebilir.</p>
@@ -166,6 +166,11 @@
           <h2>İlgili Kurumsal Bültenler &amp; Dizin Kayıtları</h2>
           <div class="related-grid">
           <div class="related-card">
+            <span class="rel-tag">Otomotiv Teknolojisi</span>
+            <h3><a href="https://serkankacan69.github.io/bultenler/bulten-20261128-163233.html">Uzmanlardan Kritik Akü Uyarısı: Zayıf Voltaj Araç Beyni ile Anahtar Senkronizasyonunu Bozabiliyor</a></h3>
+            <p>Modern araçlarda gövde kontrol modülü (BCM), motor kontrol ünitesi (ECU) ve direksiyon kolonu kilidi (ESL) yüksek h...</p>
+          </div>
+          <div class="related-card">
             <span class="rel-tag">Mevsimsel Bakım &amp; Sürüş</span>
             <h3><a href="https://serkankacan69.github.io/bultenler/bulten-20261128-144155.html">Soğuk Havaların Görülmeyen Etkisi: CR2032 Kumanda Pilleri Sıfırın Altında Yüzde 40 Güç Kaybediyor</a></h3>
             <p>Düşük kış sıcaklıkları yalnızca motor marş aküsünü değil, araç kumandalarının içinde yer alan lityum düğme pilleri ...</p>
@@ -174,11 +179,6 @@
             <span class="rel-tag">Siber Güvenlik &amp; Otomotiv</span>
             <h3><a href="https://serkankacan69.github.io/bultenler/bulten-20261128-130256.html">Modern Otomobillerde OBD Portundan Araç Çalmaya Karşı Yeni Önlem: Security Gateway (SGW) Modülleri</a></h3>
             <p>Son yıllarda üretilen pek çok otomobil modelinde OBD-II arıza tespit soketi ile immobilizer ve motor kontrol ünitel...</p>
-          </div>
-          <div class="related-card">
-            <span class="rel-tag">Elektrikli Araçlar</span>
-            <h3><a href="https://serkankacan69.github.io/bultenler/bulten-20261114-145525.html">Elektrikli ve Hibrit Araçlarda Dijital Anahtar (NFC/UWB) Dönemi: 12V Akü Bittiğinde Kapılar Nasıl Açılır?</a></h3>
-            <p>Elektrikli ve hibrit otomobillerde fiziksel anahtarların yerini hızla akıllı telefon tabanlı NFC, Bluetooth Low Ene...</p>
           </div>
           <div class="related-card">
             <span class="rel-tag">Tam Dizin</span>
